@@ -9,3 +9,6 @@ Backlog上のボードに予定と実績を表示する拡張機能です。
 
 ## インストール手順
 Chromeの拡張機能の管理からパッケージ化されていない拡張機能を取り込むからBacklogAgileExtentionのディレクトリを選択してください。
+
+## ブログなど
+Qiita https://qiita.com/ho-rai/items/18909407d2dcd0c24585
